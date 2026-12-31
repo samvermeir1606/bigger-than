@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bigger Than</title>
+<meta name="description" content="Two options, one question: which is bigger? Countries, movies, Flemish cities and skyscrapers.">
+<meta name="theme-color" content="#12183a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home">
+  <header>
+    <h1>Bigger <span class="sign" aria-hidden="true"></span> Than</h1>
+    <p>Two options. Pick the bigger one.</p>
+  </header>
+  <div class="modes" role="group" aria-label="Game length">
+    <button data-mode="ten">10 questions</button>
+    <button data-mode="endless">Until you miss</button>
+  </div>
+  <div id="categories"></div>
+</main>
+
+<main id="game" hidden>
+  <header class="bar">
+    <button id="quit">Quit</button>
+    <h2 id="question"></h2>
+    <p id="score"></p>
+  </header>
+  <div id="arena">
+    <button class="side a" data-side="0"></button>
+    <div id="badge" aria-hidden="true"><span class="or">or</span><span class="sign"></span></div>
+    <button class="side b" data-side="1"></button>
+  </div>
+  <footer>
+    <p id="verdict" aria-live="polite"></p>
+    <button id="next" class="primary">Next</button>
+  </footer>
+</main>
+
+<main id="end" hidden>
+  <p id="endCategory"></p>
+  <p id="endScore"></p>
+  <p id="endNote"></p>
+  <div class="actions">
+    <button id="again" class="primary">Play again</button>
+    <button id="home2">Categories</button>
+  </div>
+  <ol id="recap"></ol>
+</main>
+<script src="js/data.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
